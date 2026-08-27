@@ -1,0 +1,10 @@
+[project]
+name = "uhpm"
+version = "0.1.0"
+description = "Paste a YouTube link, get its filler-word density (UhPM)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "youtube-transcript-api",
+    "yt-dlp",
+]
